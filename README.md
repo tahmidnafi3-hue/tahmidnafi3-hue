@@ -1,38 +1,31 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/tahmidnafi3-hue/tahmidnafi3-hue/main/banner.svg" alt="Tahmid Monzur Nafi — AI/ML Engineer in Progress and Software Developer" width="100%" />
+  <img src="https://raw.githubusercontent.com/tahmidnafi3-hue/tahmidnafi3-hue/main/banner.svg" alt="Tahmid Monzur Nafi — software development and applied AI" width="100%" />
 </div>
 
 <p align="center">
-  <strong>AI / ML Engineer in Progress · Software Developer</strong><br/>
-  Learning by building across intelligent software and practical tools.
+  <strong>Software Developer · AI/ML Engineer in Progress</strong><br/>
+  Building software today; learning applied AI step by step.
 </p>
 
 ---
 
-I’m developing as a software engineer while exploring **Python, machine learning, LLMs, AI agents, and automation**. I’m interested in turning ideas into useful software, understanding how each part works, and sharing clear notes about progress and limitations.
+I’m a software developer working with **Rust, Tauri, React, and TypeScript**. I’m building my foundations in AI and machine learning, with a growing interest in Python, LLMs, AI agents, and automation.
 
-### What I’m exploring
+### Current direction
 
-| Software development | Applied AI |
-|:--|:--|
-| Python · desktop applications · automation | Machine learning · LLMs · AI agents |
-
-### Tools I’ve used
-
-`Rust` · `Tauri` · `React` · `TypeScript`
+- **Software:** desktop applications and practical developer tools
+- **Learning:** Python, machine learning, LLMs, and AI agents
 
 ### Project work
 
-**CLOUDX** · private, pre-release  
-A Windows virtual-drive application built with Rust, Tauri, React, and TypeScript. It includes a local vault and simulator. The TeraBox integration remains experimental and unverified.  
-[Project repository](https://github.com/tahmidnafi3-hue/cloudx)
+I’ve built **CLOUDX**, a pre-release Windows virtual-drive application using Rust, Tauri, React, and TypeScript. It includes a local vault and simulator; the TeraBox integration is experimental and unverified.
 
-### My approach
+The repository is private, so its code and setup are not available for public review. I’ll add public projects here as they’re ready to share.
 
-- Build practical projects to strengthen my software and AI foundations.
-- Explain setup and verification so others can follow the work.
-- Be direct about what is implemented, experimental, and still in progress.
+### Engineering approach
+
+Clear setup and verification notes · practical testing · honest status and limitations
 
 ---
 
-<p align="center"><sub>My focus areas describe what I’m learning and building toward; the project notes describe the work currently visible on this profile.</sub></p>
+<p align="center"><sub>Technologies listed as project tools are based on work in my current private project. AI/ML topics describe my learning direction.</sub></p>
