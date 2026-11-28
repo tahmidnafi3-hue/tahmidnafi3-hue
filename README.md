@@ -9,18 +9,16 @@
 
 ---
 
-I’m a software developer working with **Rust, Tauri, React, and TypeScript**. I’m building my foundations in AI and machine learning, with a growing interest in Python, LLMs, AI agents, and automation.
+I’m building my software development foundations and learning applied AI step by step. I’m interested in Python, machine learning, LLMs, AI agents, and automation, and I’m working toward sharing small, complete projects with clear setup and honest limitations.
 
 ### Current direction
 
-- **Software:** desktop applications and practical developer tools
-- **Learning:** Python, machine learning, LLMs, and AI agents
+- **Learning:** Python, machine learning, LLMs, AI agents, and automation
+- **Project goal:** publish practical, well-documented software as it becomes ready to share
 
-### Project work
+### Planned work
 
-I’ve built **CLOUDX**, a pre-release Windows virtual-drive application using Rust, Tauri, React, and TypeScript. It includes a local vault and simulator; the TeraBox integration is experimental and unverified.
-
-The repository is private, so its code and setup are not available for public review. I’ll add public projects here as they’re ready to share.
+I’m interested in exploring desktop applications and developer tools with Rust, Tauri, React, and TypeScript. These are areas I plan to learn and demonstrate in future public projects.
 
 ### Engineering approach
 
@@ -28,4 +26,4 @@ Clear setup and verification notes · practical testing · honest status and lim
 
 ---
 
-<p align="center"><sub>Technologies listed as project tools are based on work in my current private project. AI/ML topics describe my learning direction.</sub></p>
+<p align="center"><sub>My focus areas describe what I’m learning and building toward. Public project links will be added when there is work available to review.</sub></p>
