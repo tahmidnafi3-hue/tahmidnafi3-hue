@@ -1,29 +1,37 @@
-# Tahmid Monzur Nafi
+<h1 align="center">Tahmid Monzur Nafi</h1>
 
-**AI/ML Engineer in Progress · Software Developer**
+<p align="center">
+  <strong>AI/ML Engineer in Progress · Software Developer</strong><br/>
+  Exploring applied AI and building practical software.
+</p>
 
-I’m developing my skills in software engineering and applied AI, with interests in Python, machine learning, LLMs, AI agents, and automation. I’m most interested in building useful software, learning from experiments, and documenting what works and what still needs work.
-
-## Areas I’m exploring
-
-- Python and software development
-- Machine learning and applied AI
-- LLMs and AI agent applications
-- Automation and developer tools
-
-## How I approach projects
-
-I value clear setup instructions, practical testing, and honest notes about limitations. I want my projects to be understandable and useful to other developers, as well as a record of what I’m learning.
-
-## Project
-
-- **CLOUDX** — A pre-release Windows virtual-drive application using Rust, Tauri, React, and TypeScript. Its TeraBox integration is experimental and has not been verified against the live service.  
-  [Repository](https://github.com/tahmidnafi3-hue/cloudx) · private
-
-## Currently
-
-Building my foundation across AI/ML and software development. I’ll feature more work here as it’s ready to share publicly.
+<p align="center">
+  <a href="https://github.com/tahmidnafi3-hue">GitHub</a>
+</p>
 
 ---
 
-*Interests and learning areas describe my current direction, not claims of professional experience or expertise.*
+I’m developing my skills across software engineering and applied AI. My interests include Python, machine learning, LLMs, AI agents, and automation. I enjoy building useful tools, experimenting with ideas, and documenting what works and what still needs work.
+
+### Areas I’m exploring
+
+| Software | Applied AI |
+|:--|:--|
+| Python development · desktop applications · automation | Machine learning · LLMs · AI agents |
+
+### Tools used in my current project work
+
+`Rust` `Tauri` `React` `TypeScript`
+
+### Selected project
+
+**[CLOUDX](https://github.com/tahmidnafi3-hue/cloudx)** · *Private · pre-release*  
+A Windows virtual-drive application built with Rust, Tauri, React, and TypeScript. The TeraBox integration is experimental and has not been verified against the live service.
+
+### What I value
+
+Clear setup instructions · practical testing · honest limitations · useful documentation
+
+---
+
+<p align="center"><sub>Interests describe my current direction; they are not claims of professional expertise.</sub></p>
