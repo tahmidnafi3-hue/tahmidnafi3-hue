@@ -3,27 +3,36 @@
 </div>
 
 <p align="center">
-  <strong>Software Developer · AI/ML Engineer in Progress</strong><br/>
-  Building software today; learning applied AI step by step.
+  <strong>Aspiring AI/ML Engineer · AI-assisted App Builder</strong><br/>
+  Learning software engineering by building and improving applications.
 </p>
 
 ---
 
-I’m building my software development foundations and learning applied AI step by step. I’m interested in Python, machine learning, LLMs, AI agents, and automation, and I’m working toward sharing small, complete projects with clear setup and honest limitations.
+I’m developing my software engineering skills and working toward AI/ML engineering. I use AI tools to help build applications, and I’m learning the programming and machine learning foundations behind them.
 
-### Current direction
+### Skills
 
-- **Learning:** Python, machine learning, LLMs, AI agents, and automation
-- **Project goal:** publish practical, well-documented software as it becomes ready to share
+**Strong**
 
-### Planned work
+- AI prompting
+- Building and iterating on applications with AI assistance
 
-I’m interested in exploring desktop applications and developer tools with Rust, Tauri, React, and TypeScript. These are areas I plan to learn and demonstrate in future public projects.
+**Learning**
 
-### Engineering approach
+- Python and software engineering fundamentals
+- Machine learning
+- LLM applications and AI agents
+- Git, testing, and APIs
 
-Clear setup and verification notes · practical testing · honest status and limitations
+### Projects
+
+I don’t have a public project repository to share yet. I’m working toward publishing small, complete projects with clear setup instructions, evaluation, and honest limitations.
+
+### Contact
+
+Contact details will be added when available.
 
 ---
 
-<p align="center"><sub>My focus areas describe what I’m learning and building toward. Public project links will be added when there is work available to review.</sub></p>
+<p align="center"><sub>Skills reflect my current self-assessment. Public projects will provide examples as I publish them.</sub></p>
