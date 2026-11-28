@@ -1,38 +1,30 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/tahmidnafi3-hue/tahmidnafi3-hue/main/banner.svg" alt="Tahmid Monzur Nafi — software development and applied AI" width="100%" />
+  <img src="https://raw.githubusercontent.com/tahmidnafi3-hue/tahmidnafi3-hue/main/banner.svg" alt="Tahmid Monzur Nafi — AI/ML Engineer" width="100%" />
 </div>
 
 <p align="center">
-  <strong>Aspiring AI/ML Engineer · AI-assisted App Builder</strong><br/>
-  Learning software engineering by building and improving applications.
+  <strong>AI/ML Engineer</strong><br/>
+  Python · LLMs · Agentic AI
 </p>
 
 ---
 
-I’m developing my software engineering skills and working toward AI/ML engineering. I use AI tools to help build applications, and I’m learning the programming and machine learning foundations behind them.
+I work across Python, large language models, and agentic AI. This profile will showcase projects with reproducible evaluation, clear engineering decisions, and honest failure analysis.
 
 ### Skills
 
-**Strong**
+- **AI/ML:** Python, LLMs, Agentic AI, Prompt engineering
 
-- AI prompting
-- Building and iterating on applications with AI assistance
+### Roadmap
 
-**Learning**
-
-- Python and software engineering fundamentals
-- Machine learning
-- LLM applications and AI agents
-- Git, testing, and APIs
+1. **Agentic AI project** with a fixed evaluation set and measured results
+2. **RAG system** with retrieval evaluation and answer evaluation
+3. **Model and prompt comparison** on a fixed test set
 
 ### Projects
 
-I don’t have a public project repository to share yet. I’m working toward publishing small, complete projects with clear setup instructions, evaluation, and honest limitations.
-
-### Contact
-
-Contact details will be added when available.
+I don’t have a public project repository to showcase yet. I’ll add projects here when their code, evaluation, demo, and limitations are ready to review.
 
 ---
 
-<p align="center"><sub>Skills reflect my current self-assessment. Public projects will provide examples as I publish them.</sub></p>
+<p align="center"><sub>Project results will be reported only after they are measured.</sub></p>
