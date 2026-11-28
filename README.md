@@ -1,45 +1,38 @@
 <div align="center">
-
-# Tahmid Monzur Nafi
-
-### AI / ML Engineer in Progress · Software Developer
-
-**Building my foundations in AI and software by exploring ideas, writing code, and learning through projects.**
-
-[![GitHub](https://img.shields.io/badge/GitHub-tahmidnafi3--hue-181717?style=flat-square&logo=github)](https://github.com/tahmidnafi3-hue)
-
+  <img src="https://raw.githubusercontent.com/tahmidnafi3-hue/tahmidnafi3-hue/main/banner.svg" alt="Tahmid Monzur Nafi — AI/ML Engineer in Progress and Software Developer" width="100%" />
 </div>
+
+<p align="center">
+  <strong>AI / ML Engineer in Progress · Software Developer</strong><br/>
+  Learning by building across intelligent software and practical tools.
+</p>
 
 ---
 
-## What I’m working toward
+I’m developing as a software engineer while exploring **Python, machine learning, LLMs, AI agents, and automation**. I’m interested in turning ideas into useful software, understanding how each part works, and sharing clear notes about progress and limitations.
 
-I’m growing as a software developer while exploring **machine learning, Python, LLMs, AI agents, and automation**. I’m interested in practical applications: understanding a problem, building a working solution, and being clear about what’s complete and what still needs work.
+### What I’m exploring
 
-## Current interests
-
-| Build | Explore |
+| Software development | Applied AI |
 |:--|:--|
-| Python applications · automation · desktop software | Machine learning · LLMs · AI agents |
+| Python · desktop applications · automation | Machine learning · LLMs · AI agents |
 
-## Tools in my project work
+### Tools I’ve used
 
-`Rust` &nbsp; `Tauri` &nbsp; `React` &nbsp; `TypeScript`
+`Rust` · `Tauri` · `React` · `TypeScript`
 
-## Project
+### Project work
 
-### [CLOUDX](https://github.com/tahmidnafi3-hue/cloudx) <sub>Private · pre-release</sub>
+**CLOUDX** · private, pre-release  
+A Windows virtual-drive application built with Rust, Tauri, React, and TypeScript. It includes a local vault and simulator. The TeraBox integration remains experimental and unverified.  
+[Project repository](https://github.com/tahmidnafi3-hue/cloudx)
 
-A Windows virtual-drive application built with Rust, Tauri, React, and TypeScript. The project includes a local vault and simulator; its TeraBox integration is **experimental and unverified**.
+### My approach
 
-## How I build
-
-- **Clear scope:** describe what works and label unfinished or unverified parts.
-- **Practical engineering:** include setup, testing, and verification notes.
-- **Steady learning:** use projects to deepen my software and AI foundations.
+- Build practical projects to strengthen my software and AI foundations.
+- Explain setup and verification so others can follow the work.
+- Be direct about what is implemented, experimental, and still in progress.
 
 ---
 
-<div align="center">
-<sub>Interests reflect what I’m learning and building toward; project details reflect the work currently visible here.</sub>
-</div>
+<p align="center"><sub>My focus areas describe what I’m learning and building toward; the project notes describe the work currently visible on this profile.</sub></p>
