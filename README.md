@@ -16,7 +16,7 @@
 
 ## 👋 About
 
-I'm a student learning AI and machine learning. I build websites, games and
+I'm a student learning AI and machine learning. I build websites and
 small tools with Python, JavaScript and AI-assisted coding, and I'm working
 toward projects with measured results and honest write-ups.
 
